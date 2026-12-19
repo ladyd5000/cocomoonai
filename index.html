@@ -192,7 +192,7 @@ footer a{text-decoration:none;padding:8px 0}
     {c:'#b98d4f',t:'My Confessional',s:'YouTube · Music',d:"Love. Heartache. The lyrics you felt but couldn't say. Short lyric videos built from original songs and real stories.",l:'Listen on YouTube',h:'https://www.youtube.com/results?search_query=My+Confessional'}
   ];
   document.getElementById('grid').innerHTML=projects.map(p=>`<article class="card"><div class="dot" style="background:${p.c}"></div><h3>${p.t}</h3><div class="st">${p.s}</div><p>${p.d}</p>${p.x?`<div class="lk">${p.x.map(([n,h])=>`<a href="${h}">${n}</a>`).join('')}</div>`:`<a href="${p.h}">${p.l}</a>`}</article>`).join('');
-  const soc=[['YouTube','https://www.youtube.com/@cocomoonmagic'],['TikTok','https://www.tiktok.com/@cocomoonmagic'],['Instagram','https://www.instagram.com/cocomoonmagic'],['Facebook','https://www.facebook.com/cocomoonai']];
+  const soc=[['YouTube','https://www.youtube.com/@cocomoonmagic'],['TikTok','https://www.tiktok.com/@cocomoonmagic'],['Instagram','https://www.instagram.com/cocomoonmagic'],['Facebook','https://www.facebook.com/cocomoonmagic']];
   document.getElementById('soc').innerHTML=soc.map(([n,h])=>`<a href="${h}">${n}</a>`).join('');
 }
 </script>

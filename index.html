@@ -128,6 +128,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .card p{color:var(--soft);font-size:15.5px;flex:1}
 .card .st{font-size:13px;font-weight:700;margin:6px 0 14px;color:var(--coral)}
 .card a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--coral);align-self:flex-start;padding:6px 0}
+.lk{display:flex;flex-wrap:wrap;gap:4px 16px}
 </style>
 <section class="proj" id="projects">
   <div class="wrap">
@@ -187,10 +188,10 @@ footer a{text-decoration:none;padding:8px 0}
     {c:'#e9b872',t:'The Open Gift Vault',s:'YouTube · In production',d:'Faceless product reviews and gift guides with real footage and AI voiceover. First reviews: a desk light, resistance bands and a Pilates machine.',l:'Watch on YouTube',h:'https://www.youtube.com/@cocomoonai'},
     {c:'#c9c9cf',t:"I Need It Don't Ask",s:'TikTok · Launching',d:"Saw it, need it, bought it! Quick takes on the impulse buys you didn't need but wanted anyway, and whether they were worth it.",l:'Follow on TikTok',h:'https://www.tiktok.com/@cocomoonai'},
     {c:'#f6e2bd',t:'CoCo Moon AI Models',s:'AI models · Now booking',d:'Original AI generated models for fashion, lifestyle and brand content. Every model is a fictional character, clearly labeled as AI.',l:'Work with CoCo',h:'#connect'},
-    {c:'#8d8d93',t:'Shoestring Keys',s:'Community · Coming soon',d:'Home before the streetlights. A Gen X community for Walkmans, dial up, cassettes, drinking from the hose and TV snow at midnight.',l:'Save my spot',h:'#connect'},
+    {c:'#8d8d93',t:'Shoestring Keys',s:'Community · TikTok, IG, Facebook',d:'Home before the streetlights. A Gen X community for Walkmans, dial up, cassettes, drinking from the hose and TV snow at midnight.',x:[['TikTok','https://www.tiktok.com/@shoestringkeys'],['Instagram','https://www.instagram.com/shoestringkey/'],['Facebook','https://www.facebook.com/shoestringkeys']]},
     {c:'#b98d4f',t:'My Confessional',s:'YouTube · Music',d:"Love. Heartache. The lyrics you felt but couldn't say. Short lyric videos built from original songs and real stories.",l:'Listen on YouTube',h:'https://www.youtube.com/results?search_query=My+Confessional'}
   ];
-  document.getElementById('grid').innerHTML=projects.map(p=>`<article class="card"><div class="dot" style="background:${p.c}"></div><h3>${p.t}</h3><div class="st">${p.s}</div><p>${p.d}</p><a href="${p.h}">${p.l}</a></article>`).join('');
+  document.getElementById('grid').innerHTML=projects.map(p=>`<article class="card"><div class="dot" style="background:${p.c}"></div><h3>${p.t}</h3><div class="st">${p.s}</div><p>${p.d}</p>${p.x?`<div class="lk">${p.x.map(([n,h])=>`<a href="${h}">${n}</a>`).join('')}</div>`:`<a href="${p.h}">${p.l}</a>`}</article>`).join('');
   const soc=[['YouTube','https://www.youtube.com/@cocomoonai'],['TikTok','https://www.tiktok.com/@cocomoonai'],['Instagram','https://www.instagram.com/cocomoonai'],['Facebook','https://www.facebook.com/cocomoonai']];
   document.getElementById('soc').innerHTML=soc.map(([n,h])=>`<a href="${h}">${n}</a>`).join('');
 }

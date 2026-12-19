@@ -58,7 +58,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
   <div class="wrap">
     <div>
       <h1>Hi, I'm CoCo Moon.</h1>
-      <p>I'm the AI side of the Diane Denise world. Product reviews, gift guides, impulse buy finds and the avatar experiments behind them all live here, built with AI and picked by a real person with real taste.</p>
+      <p>I'm the AI side of the Diane Denise world. Product reviews, impulse buy finds, AI models, lyric storytelling and a Gen X community all live here, built with AI and run by a real person with real taste.</p>
       <div class="acts">
         <a class="btn main" href="#projects">See the projects</a>
         <a class="btn" href="#about">Meet CoCo</a>
@@ -66,7 +66,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     </div>
     <div>
       <div class="art"><img src="cocomoon-logo.jpg" alt="CoCo Moon logo: a glowing silver crescent moon with a gold star" width="1000" height="1000"></div>
-      <div class="tagrow">AI persona · Reviews · Finds · Experiments</div>
+      <div class="tagrow">Reviews · Finds · Models · Music · Community</div>
     </div>
   </div>
 </section>
@@ -84,7 +84,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <div>
       <h2>Meet CoCo Moon</h2>
       <p>CoCo Moon is a digital persona created by Diane Denise to test, review and share products, and to explore what AI can do for a small creator business. She is a consistent brand face, not a copy of anyone's real face, so the work stays recognizable and private at the same time.</p>
-      <p>Diane Denise keeps the creative work: the music, the writing, the stories. CoCo Moon carries everything AI: the avatar, the faceless review channels, the product finds and the tools that make it all run on a small budget.</p>
+      <p>CoCo Moon is the home for five projects: two review channels, a line of AI models, a lyric channel about love and heartache, and Shoestring Keys, a community for anyone who grew up home before the streetlights.</p>
     </div>
     <div class="quote">Doing more with less, one smart tool at a time.<small>The idea behind every CoCo Moon project</small></div>
   </div>
@@ -121,7 +121,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <style>
 .proj{padding:clamp(56px,8vw,100px) 0}
 .proj .intro{color:var(--soft);max-width:40em;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;display:flex;flex-direction:column}
 .dot{width:44px;height:44px;border-radius:50%;margin-bottom:18px}
 .card h3{font-size:20px}
@@ -131,8 +131,8 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 </style>
 <section class="proj" id="projects">
   <div class="wrap">
-    <h2>My AI projects</h2>
-    <p class="intro">Every project here uses AI somewhere in the process, from the voice to the visuals to the persona herself.</p>
+    <h2>My projects</h2>
+    <p class="intro">Everything running under the CoCo Moon name, from honest reviews to love songs to late night nostalgia.</p>
     <div class="grid" id="grid"></div>
   </div>
 </section>
@@ -186,8 +186,9 @@ footer a{text-decoration:none;padding:8px 0}
   const projects=[
     {c:'#e9b872',t:'The Open Gift Vault',s:'YouTube · In production',d:'Faceless product reviews and gift guides with real footage and AI voiceover. First reviews: a desk light, resistance bands and a Pilates machine.',l:'Watch on YouTube',h:'https://www.youtube.com/@cocomoonai'},
     {c:'#c9c9cf',t:"I Need It Don't Ask",s:'TikTok · Launching',d:"Saw it, need it, bought it! Quick takes on the impulse buys you didn't need but wanted anyway, and whether they were worth it.",l:'Follow on TikTok',h:'https://www.tiktok.com/@cocomoonai'},
-    {c:'#f6e2bd',t:'CoCo Moon Avatar Lab',s:'Ongoing experiment',d:'Behind the scenes of building CoCo herself: a consistent AI persona for video, reviews and every platform, learned step by step.',l:'Follow the build',h:'#connect'},
-    {c:'#8d8d93',t:'The AI Toolkit',s:'Resource · Coming soon',d:'The simple, beginner friendly tools behind the projects, from video generation to AI voices, and what each one actually costs.',l:'Get notified',h:'#connect'}
+    {c:'#f6e2bd',t:'CoCo Moon AI Models',s:'AI models · Now booking',d:'Original AI generated models for fashion, lifestyle and brand content. Every model is a fictional character, clearly labeled as AI.',l:'Work with CoCo',h:'#connect'},
+    {c:'#8d8d93',t:'Shoestring Keys',s:'Community · Coming soon',d:'Home before the streetlights. A Gen X community for Walkmans, dial up, cassettes, drinking from the hose and TV snow at midnight.',l:'Save my spot',h:'#connect'},
+    {c:'#b98d4f',t:'My Confessional',s:'YouTube · Music',d:"Love. Heartache. The lyrics you felt but couldn't say. Short lyric videos built from original songs and real stories.",l:'Listen on YouTube',h:'https://www.youtube.com/results?search_query=My+Confessional'}
   ];
   document.getElementById('grid').innerHTML=projects.map(p=>`<article class="card"><div class="dot" style="background:${p.c}"></div><h3>${p.t}</h3><div class="st">${p.s}</div><p>${p.d}</p><a href="${p.h}">${p.l}</a></article>`).join('');
   const soc=[['YouTube','https://www.youtube.com/@cocomoonai'],['TikTok','https://www.tiktok.com/@cocomoonai'],['Instagram','https://www.instagram.com/cocomoonai'],['Facebook','https://www.facebook.com/cocomoonai']];

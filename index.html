@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoCo Moon</title>
+<meta name="claude:search" content="A one page website for CoCo Moon, an AI persona brand that showcases AI projects such as faceless product review channels, impulse buy finds and an avatar lab. It has a hero with a glowing moon illustration, an about section, a featured project, a grid of project cards, disclosures and a contact section. Deep midnight teal with pearl and coral accents, like a creator portfolio or link hub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0b1d26);--deep:light-dark(#0b1d26,#071419);--ink:light-dark(#0b1d26,#f2ede4);--soft:light-dark(#3d5560,#a9bcc2);--pearl:#f2ede4;--coral:#ff6b5b;--card:light-dark(#ffffff,#10262f);--line:light-dark(#d9d3c7,#1f3a45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"DM Sans",sans-serif;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(30px,4.5vw,46px)}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor}
+.btn.main{background:var(--coral);border-color:var(--coral);color:#1a0b08}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--deep);color:var(--pearl);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1.1}
+.logo b{font-family:Unbounded,sans-serif;font-size:19px;letter-spacing:.02em}
+.logo span{font-size:13px;color:#a9bcc2}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+.top nav a:hover{background:#ffffff14}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home"><b>COCO MOON</b><span>AI, reviews &amp; finds</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#connect">Connect</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--deep);color:var(--pearl);padding:clamp(40px,7vw,90px) 0 clamp(48px,8vw,100px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px)}
+.hero p{font-size:18px;color:#c9d6da;max-width:34em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.art{position:relative;aspect-ratio:1}
+.art svg{width:100%;height:100%;display:block}
+.tagrow{margin-top:14px;text-align:center;color:#a9bcc2;font-size:14px}
+@keyframes drift{to{transform:rotate(360deg)}}
+.orbit{transform-origin:250px 250px;animation:drift 60s linear infinite}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:420px;margin:0 auto;width:100%}}
+</style>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <h1>Hi, I'm CoCo Moon.</h1>
+      <p>I'm the AI side of the Diane Denise world. Product reviews, gift guides, impulse buy finds and the avatar experiments behind them all live here, built with AI and picked by a real person with real taste.</p>
+      <div class="acts">
+        <a class="btn main" href="#projects">See the projects</a>
+        <a class="btn" href="#about">Meet CoCo</a>
+      </div>
+    </div>
+    <div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 500 500">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f2ede4" stop-opacity=".35"/><stop offset="1" stop-color="#f2ede4" stop-opacity="0"/></radialGradient>
+            <mask id="cres"><rect width="500" height="500" fill="#fff"/><circle cx="305" cy="205" r="118" fill="#000"/></mask>
+          </defs>
+          <circle cx="250" cy="250" r="240" fill="url(#glow)"/>
+          <g fill="#f2ede4" opacity=".8">
+            <circle cx="60" cy="80" r="2"/><circle cx="430" cy="60" r="2.5"/><circle cx="460" cy="300" r="1.8"/><circle cx="40" cy="380" r="2.2"/><circle cx="380" cy="450" r="1.6"/><circle cx="120" cy="470" r="2"/><circle cx="200" cy="40" r="1.5"/>
+          </g>
+          <circle cx="250" cy="250" r="190" fill="none" stroke="#f2ede4" stroke-opacity=".18" stroke-dasharray="2 8"/>
+          <circle cx="250" cy="250" r="150" fill="#f2ede4" mask="url(#cres)"/>
+          <g mask="url(#cres)" fill="#d8d0c2"><circle cx="190" cy="300" r="16"/><circle cx="160" cy="230" r="9"/><circle cx="230" cy="360" r="11"/></g>
+          <g class="orbit">
+            <circle cx="250" cy="60" r="20" fill="#ff6b5b"/>
+            <circle cx="440" cy="250" r="13" fill="#7fd1c7"/>
+            <circle cx="115" cy="385" r="16" fill="#f2ede4"/>
+          </g>
+        </svg>
+      </div>
+      <div class="tagrow">AI persona · Reviews · Finds · Experiments</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{padding:clamp(56px,8vw,100px) 0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start}
+.about p{color:var(--soft);font-size:17px;max-width:40em}
+.quote{background:var(--coral);color:#1a0b08;border-radius:20px;padding:36px 32px;font-family:Unbounded,sans-serif;font-size:clamp(22px,2.6vw,30px);line-height:1.2}
+.quote small{display:block;margin-top:18px;font:500 15px "DM Sans",sans-serif}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Meet CoCo Moon</h2>
+      <p>CoCo Moon is a digital persona created by Diane Denise to test, review and share products, and to explore what AI can do for a small creator business. She is a consistent brand face, not a copy of anyone's real face, so the work stays recognizable and private at the same time.</p>
+      <p>Diane Denise keeps the creative work: the music, the writing, the stories. CoCo Moon carries everything AI: the avatar, the faceless review channels, the product finds and the tools that make it all run on a small budget.</p>
+    </div>
+    <div class="quote">Doing more with less, one smart tool at a time.<small>The idea behind every CoCo Moon project</small></div>
+  </div>
+</section>
+
+<style>
+.feat{background:var(--coral);color:#1a0b08;padding:clamp(48px,7vw,90px) 0}
+.feat .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.feat p{font-size:17px;max-width:34em}
+.feat .lbl{font-weight:700;margin-bottom:8px}
+.feat .btn{border-color:#1a0b08}
+.box{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.box div{background:#1a0b08;color:var(--pearl);border-radius:16px;padding:20px 16px;font-size:15px}
+.box b{display:block;font-family:Unbounded,sans-serif;font-size:22px;margin-bottom:6px;color:#ffb4aa}
+@media(max-width:820px){.feat .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="feat">
+  <div class="wrap">
+    <div>
+      <div class="lbl">Featured project</div>
+      <h2>The Open Gift Vault</h2>
+      <p>A faceless YouTube channel of honest product reviews and gift guides. Real products I own and use, real footage, an AI voice and a clear point of view on whether it's worth your money.</p>
+      <a class="btn" href="#projects">Open the Vault</a>
+    </div>
+    <div class="box">
+      <div><b>Real</b>Products owned and used before they're reviewed</div>
+      <div><b>AI</b>Voiceover and editing that keep production lean</div>
+      <div><b>Clear</b>Affiliate links always disclosed up front</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{padding:clamp(56px,8vw,100px) 0}
+.proj .intro{color:var(--soft);max-width:40em;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;display:flex;flex-direction:column}
+.dot{width:44px;height:44px;border-radius:50%;margin-bottom:18px}
+.card h3{font-size:20px}
+.card p{color:var(--soft);font-size:15.5px;flex:1}
+.card .st{font-size:13px;font-weight:700;margin:6px 0 14px;color:var(--coral)}
+.card a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--coral);align-self:flex-start;padding:6px 0}
+</style>
+<section class="proj" id="projects">
+  <div class="wrap">
+    <h2>My AI projects</h2>
+    <p class="intro">Every project here uses AI somewhere in the process, from the voice to the visuals to the persona herself.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.disc{background:var(--deep);color:var(--pearl);padding:48px 0}
+.disc .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.disc h3{font-size:18px;color:#ffb4aa}
+.disc p{color:#c9d6da;font-size:15.5px;margin:0}
+</style>
+<section class="disc" aria-label="Disclosures">
+  <div class="wrap">
+    <div><h3>About the AI</h3><p>CoCo Moon is an AI generated persona. Her voice, image and some video content are created with AI tools and are labeled that way.</p></div>
+    <div><h3>About the links</h3><p>Some links on this site and in my videos are affiliate links. As an Amazon Associate, I earn from qualifying purchases, at no extra cost to you.</p></div>
+  </div>
+</section>
+
+<style>
+.conn{padding:clamp(56px,8vw,100px) 0;text-align:center}
+.conn p{color:var(--soft);max-width:34em;margin:0 auto 26px}
+.conn .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.mail{margin-top:14px;font-size:15px;color:var(--soft)}
+.soc{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.soc a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:500}
+</style>
+<section class="conn" id="connect">
+  <div class="wrap">
+    <h2>Say hello</h2>
+    <p>Brands, collaborations, or a product you think CoCo should try? Send it over.</p>
+    <div class="acts"><a class="btn main" href="mailto:dianedenisehq@outlook.com">Write to CoCo</a></div>
+    <div class="mail">dianedenisehq@outlook.com</div>
+    <div class="soc" id="soc"></div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#a9bcc2;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;padding:8px 0}
+</style>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a href="#connect">Connect</a><a href="https://www.bydianedenise.com">Diane Denise</a></nav>
+    <div>© 2026 CoCo Moon · A Diane Denise project</div>
+  </div>
+</footer>
+
+<script>
+{
+  const projects=[
+    {c:'#ff6b5b',t:'The Open Gift Vault',s:'YouTube · In production',d:'Faceless product reviews and gift guides with real footage and AI voiceover. First reviews: a desk light, resistance bands and a Pilates machine.',l:'Watch on YouTube',h:'https://www.youtube.com/@cocomoonai'},
+    {c:'#7fd1c7',t:"I Need It Don't Ask",s:'TikTok · Launching',d:"Saw it, need it, bought it! Quick takes on the impulse buys you didn't need but wanted anyway, and whether they were worth it.",l:'Follow on TikTok',h:'https://www.tiktok.com/@cocomoonai'},
+    {c:'#f2ede4',t:'CoCo Moon Avatar Lab',s:'Ongoing experiment',d:'Behind the scenes of building CoCo herself: a consistent AI persona for video, reviews and every platform, learned step by step.',l:'Follow the build',h:'#connect'},
+    {c:'#c9a6ff',t:'The AI Toolkit',s:'Resource · Coming soon',d:'The simple, beginner friendly tools behind the projects, from video generation to AI voices, and what each one actually costs.',l:'Get notified',h:'#connect'}
+  ];
+  document.getElementById('grid').innerHTML=projects.map(p=>`<article class="card"><div class="dot" style="background:${p.c}"></div><h3>${p.t}</h3><div class="st">${p.s}</div><p>${p.d}</p><a href="${p.h}">${p.l}</a></article>`).join('');
+  const soc=[['YouTube','https://www.youtube.com/@cocomoonai'],['TikTok','https://www.tiktok.com/@cocomoonai'],['Instagram','https://www.instagram.com/cocomoonai'],['Facebook','https://www.facebook.com/cocomoonai']];
+  document.getElementById('soc').innerHTML=soc.map(([n,h])=>`<a href="${h}">${n}</a>`).join('');
+}
+</script>
+</body>
+</html>

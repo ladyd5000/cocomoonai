@@ -205,6 +205,7 @@ footer a{text-decoration:none;padding:8px 0}
   document.getElementById('grid').innerHTML=projects.map(p=>`<article class="card"><div class="dot" style="background:${p.c}"></div><h3>${p.t}</h3><div class="st">${p.s}</div><p>${p.d}</p>${p.x?`<div class="lk">${p.x.map(([n,h])=>`<a href="${h}">${n}</a>`).join('')}</div>`:`<a href="${p.h}">${p.l}</a>`}</article>`).join('');
   const soc=[['YouTube','https://www.youtube.com/@cocomoonmagic'],['TikTok','https://www.tiktok.com/@cocomoonmagic'],['Instagram','https://www.instagram.com/cocomoonmagic'],['Facebook','https://www.facebook.com/cocomoonmagic']];
   document.getElementById('soc').innerHTML=soc.map(([n,h])=>`<a href="${h}">${n}</a>`).join('');
+  document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener'});
 }
 </script>
 </body>

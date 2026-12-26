@@ -5,7 +5,7 @@ Website for **CoCo Moon**, the AI side of the Diane Denise world: AI projects, p
 One static page, `index.html`, with no build step. Deployed on Vercel, the same way as bydianedenise.com.
 
 ## Projects listed
-- The Open Gift Vault (YouTube)
+- Let's Open The Gift (YouTube, TikTok, Instagram)
 - I Need It Don't Ask (TikTok)
 - CoCo Moon AI Models
 - Shoestring Key (@shoestringkey)

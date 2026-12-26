@@ -6,7 +6,6 @@ One static page, `index.html`, with no build step. Deployed on Vercel, the same 
 
 ## Projects listed
 - Let's Open The Gift (YouTube, TikTok, Instagram)
-- I Need It Don't Ask (TikTok)
 - CoCo Moon AI Models
 - Shoestring Key (@shoestringkey)
 - My Confessional
